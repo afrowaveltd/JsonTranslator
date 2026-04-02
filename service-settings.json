@@ -1,0 +1,51 @@
+{
+  "serviceSettings": {
+    "servers": [
+      {
+        "address": "http://10.0.0.4:5000",
+        "useKey": false,
+        "key": ""
+      },
+      {
+        "address": "http://10.0.0.100:5000",
+        "useKey": false,
+        "key": ""
+      },
+      {
+        "address": "http://10.0.0.3:5000",
+        "useKey": false,
+        "key": ""
+      },
+      {
+        "address": "http://10.0.0.6:5000",
+        "useKey": false,
+        "key": ""
+      },
+      {
+        "address": "http://localhost:5000",
+        "useKey": true,
+        "key": ""
+      }
+    ],
+    "folders": [
+      "D:\\test",
+      "D:\\test2"
+    ],
+    "ftPs": [
+      {
+        "server": "ftp://10.0.0.7",
+        "folder": [
+          "test"
+        ],
+        "login": "test",
+        "password": "test"
+      }
+    ],
+    "defaultLanguage": "en",
+    "ignoreLanguages": [
+      "cs"
+    ],
+    "pollInterval": "00:10:00",
+    "preferredAlternatives": 0
+  }
+}
